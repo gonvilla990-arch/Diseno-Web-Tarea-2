@@ -1,0 +1,51 @@
+.banner-container {
+    height: 100vh;
+    overflow: hidden;
+    position: relative;
+}
+
+.banner-img {
+    height: 100vh;
+    object-fit: cover;
+}
+
+
+.content-wrapper {
+    width: 90%;
+    max-width: 800px;
+    z-index: 1;
+}
+
+
+.btn-light {
+    background-color: rgba(255, 255, 255, 0.9);
+    transition: all 0.3s ease;
+}
+
+.btn-light:hover {
+    background-color: white;
+    transform: translateY(-2px);
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+.btn-light i {
+    margin-right: 5px;
+}
+
+
+.btn-outline-light {
+    transition: all 0.3s ease;
+}
+
+.btn-outline-light:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+
+footer {
+    background-color: rgba(0, 0, 0, 0.5);
+    backdrop-filter: blur(5px);
+}
+
+

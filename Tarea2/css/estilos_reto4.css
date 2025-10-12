@@ -1,0 +1,84 @@
+body {
+    background-color: #f8f9fa;
+}
+
+
+header {
+    position: fixed;
+    width: 100%;
+    z-index: 1000;
+}
+
+
+.seccion-servicios {
+    background-color: white;
+    box-shadow: 0 0 15px rgba(0,0,0,0.1);
+}
+
+
+.uil {
+    font-size: 3.5rem;
+    transition: all 0.3s ease;
+}
+
+
+.uil-master-card {
+    color: #f70404;
+}
+
+.uil-card-atm {
+    color: #1A1F71;
+}
+
+.uil-paypal {
+    color: #003087;
+}
+
+.uil-apple-alt {
+    color: #000000;
+}
+
+
+.col-md-3 {
+    padding: 2rem;
+    transition: all 0.3s ease;
+}
+
+.col-md-3:hover {
+    transform: translateY(-10px);
+}
+
+.col-md-3:hover .uil {
+    transform: scale(1.2);
+}
+
+
+h2 {
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: #333;
+}
+
+
+p {
+    color: #666;
+    font-size: 1rem;
+    line-height: 1.6;
+}
+
+
+.btn-secondary {
+    transition: all 0.3s ease;
+}
+
+.btn-secondary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+
+footer {
+    background-color: white;
+    border-top: 1px solid #dee2e6;
+    box-shadow: 0 -2px 10px rgba(0,0,0,0.05);
+}

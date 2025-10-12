@@ -1,0 +1,64 @@
+header {
+    position: fixed;
+    width: 100%;
+    z-index: 1000;
+}
+
+.banner-content {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    width: 100%;
+    max-width: 1200px;
+    padding: 0 15px;
+}
+
+.btn-secondary {
+    transition: all 0.3s ease;
+}
+
+.btn-secondary:hover {
+    transform: translateY(-2px);
+}
+
+.hero-banner {
+    height: 1080px;
+    width: 100%;
+    background-image: url('../imagenes/reto6.jpg'); 
+    background-size: cover;
+    background-position: center;
+    border-color: rgba(33, 37, 41, 0.6);
+    background-blend-mode: overlay;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    position: relative;
+}
+
+
+footer {
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    backdrop-filter: blur(5px);
+}
+
+
+.button-group {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    align-items: center;
+}
+
+.btn-lg {
+    width: 80%;
+    margin: 0;
+    padding: 15px 30px;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+
